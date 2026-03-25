@@ -4,33 +4,51 @@ import { NavUser } from '@/components/nav-user';
 import { Sidebar, SidebarContent, SidebarFooter, SidebarHeader, SidebarMenu, SidebarMenuButton, SidebarMenuItem } from '@/components/ui/sidebar';
 import { type NavItem } from '@/types';
 import { Link } from '@inertiajs/react';
-import { BookOpen, Folder, LayoutGrid } from 'lucide-react';
+import { Package, ShoppingCart, Users, TrendingUp, LayoutDashboard, Settings } from 'lucide-react';
 import AppLogo from './app-logo';
 
 const mainNavItems: NavItem[] = [
     {
         title: 'Dashboard',
         url: '/dashboard',
-        icon: LayoutGrid,
+        icon: LayoutDashboard,
+    },
+    {
+        title: 'Data Barang',
+        url: '/barang',
+        icon: Package,
+    },
+    {
+        title: 'Transaksi',
+        url: '/transaksi',
+        icon: ShoppingCart,
+        isComingSoon: true,
+    },
+    {
+        title: 'Pelanggan',
+        url: '/pelanggan',
+        icon: Users,
+        isComingSoon: true,
+    },
+    {
+        title: 'Laporan',
+        url: '/laporan',
+        icon: TrendingUp,
+        isComingSoon: true,
     },
 ];
 
 const footerNavItems: NavItem[] = [
     {
-        title: 'Repository',
-        url: 'https://github.com/laravel/react-starter-kit',
-        icon: Folder,
-    },
-    {
-        title: 'Documentation',
-        url: 'https://laravel.com/docs/starter-kits',
-        icon: BookOpen,
+        title: 'Settings',
+        url: '/settings/profile',
+        icon: Settings,
     },
 ];
 
 export function AppSidebar() {
     return (
-        <Sidebar collapsible="icon" variant="inset">
+        <Sidebar collapsible="icon" variant="sidebar">
             <SidebarHeader>
                 <SidebarMenu>
                     <SidebarMenuItem>
